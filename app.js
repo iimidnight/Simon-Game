@@ -17,7 +17,14 @@ document.addEventListener("keypress", function(){
 
         levelUp();
     }
-})
+});
+
+document.getElementById("startBtn").addEventListener("click", function() {
+    if (!started) {
+        started = true;
+        levelUp();
+    }
+});
 
 function playSound(color) {
     let audio = new Audio(`sounds/${color}.mp3`);

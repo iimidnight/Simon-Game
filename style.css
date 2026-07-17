@@ -49,3 +49,9 @@ body{
     margin-top: 10px;
     color: darkblue;
 }
+
+#startBtn {
+  padding: 10px 20px;
+  font-size: 18px;
+  margin: 20px;
+}

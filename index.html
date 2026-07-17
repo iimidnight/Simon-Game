@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simon Says</title>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+   <h1> Simon Says </h1> 
+   <h2>Press any key to start the game</h2>
+
+   <p id="score"></p>
+
+   <button onclick="setDifficulty('easy')">Easy</button>
+   <button onclick="setDifficulty('medium')">Medium</button>
+   <button onclick="setDifficulty('hard')">Hard</button>
+
+   <div class="button_container">
+    <div class="line-one">
+        <div class="btn red" type="button" id="red">1</div>
+        <div class="btn blue" type="button" id="blue">2</div>
+    </div>
+    <div class="line-two">
+        <div class="btn yellow" type="button" id="yellow">3</div>
+        <div class="btn green" type="button" id="green">4</div>
+    </div>
+   </div>
+
+   <script src ="app.js"></script>
+</body>
+</html>
